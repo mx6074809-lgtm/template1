@@ -72,14 +72,14 @@ header h1
 .box
 {
     background-color: white;
-    width: 500px;
+    width: 400px;
     height: 400px;
     border-radius: 15px;
     border: none;
 }
 .inner-wrapper img
 {
-    width: 500px;
+    width: 400px;
     border-radius: 12px;
     box-shadow: 0 6px 10px rgba(0, 0, 0, 0.61);
     height: 400px;
